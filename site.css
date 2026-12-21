@@ -1,0 +1,30 @@
+@font-face { font-family: Anton; src: url(Anton-Regular.ttf); font-display: swap; }
+@font-face { font-family: Poppins; src: url(Poppins-Regular.ttf); font-display: swap; }
+@font-face { font-family: Poppins; font-weight: 800; src: url(Poppins-ExtraBold.ttf); font-display: swap; }
+:root { --navy: #0E2A47; --orange: #FF6B35; --gold: #FFC145; --lagoon: #2BB3A9; --paper: #FFF8EE; --ink: #0B1320; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.65 Poppins, system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+a { color: var(--orange); font-weight: 800; }
+header { background: var(--navy); color: var(--paper); }
+.bar { max-width: 960px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; gap: 12px; }
+.bar img { width: 40px; height: auto; }
+.bar a.brand { color: var(--paper); text-decoration: none; font-family: Anton, Impact, sans-serif; font-size: 24px; letter-spacing: .5px; font-weight: 400; }
+.bar nav { margin-left: auto; display: flex; gap: 18px; }
+.bar nav a { color: var(--gold); text-decoration: none; font-size: 15px; }
+.hero { background: var(--navy); color: var(--paper); text-align: center; padding: 50px 20px 70px; }
+.hero img { width: 120px; }
+.hero h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(48px, 9vw, 88px); line-height: 1; margin: 16px 0 8px; text-transform: uppercase; }
+.hero h1 span { color: var(--gold); }
+.hero p.tag { font-size: 22px; font-weight: 800; color: var(--orange); margin: 0 0 18px; }
+.hero p { max-width: 640px; margin: 0 auto 10px; }
+main { max-width: 820px; margin: 0 auto; padding: 40px 20px 60px; }
+h2 { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 34px; color: var(--navy); text-transform: uppercase; margin: 36px 0 8px; }
+h3 { color: var(--navy); margin: 26px 0 4px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 14px; padding: 18px 20px; border-left: 6px solid var(--lagoon); box-shadow: 0 2px 10px rgba(14,42,71,.08); }
+.card b { color: var(--navy); }
+.socials { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 20px; }
+.socials a { background: var(--orange); color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 999px; font-size: 15px; }
+.muted { color: #5a6577; font-size: 15px; }
+footer { background: var(--ink); color: #c9d1dc; font-size: 14px; text-align: center; padding: 24px 20px; }
+footer a { color: var(--gold); margin: 0 8px; }
